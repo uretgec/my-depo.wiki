@@ -22,8 +22,8 @@ input::-webkit-input-speech-button {
 *always add -webkit-appearance: none;
 
 _Kaynak:_
-http://www.phpied.com/x-webkit-speech-input-and-textareas/
-http://www.sitepoint.com/html5-speech-input-fields/
-http://dvcs.w3.org/hg/speech-api/raw-file/tip/speechapi.html
-http://code.google.com/p/wami-recorder/ (Söylediklerinizi kaydetmek isterseniz.)
-http://slides.html5rocks.com/#flex-box-1
+* http://www.phpied.com/x-webkit-speech-input-and-textareas/
+* http://www.sitepoint.com/html5-speech-input-fields/
+* http://dvcs.w3.org/hg/speech-api/raw-file/tip/speechapi.html
+* http://code.google.com/p/wami-recorder/ (Söylediklerinizi kaydetmek isterseniz.)
+* http://slides.html5rocks.com/#flex-box-1
