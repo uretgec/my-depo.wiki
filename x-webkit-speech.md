@@ -8,18 +8,19 @@ Demo adresi: http://blogs.sitepointstatic.com/examples/tech/speech-input/index.h
 `<input type="text" x-webkit-speech="x-webkit-speech" />`
 
 Uygun olmayan tarayıcılarda denetlemek için deneyebileceğiniz kod bloğu. Console.log ilede bu işlemi gerçekleştirebilirsiniz.
-`if (document.createElement("input").webkitSpeech === undefined) {
+`
+    if (document.createElement("input").webkitSpeech === undefined) {
 	alert("Speech input is not supported in your browser.");
-}
+    }
 `
 
 #Stockoverflowda bulduğum bilgi: 
 You can add some style to input::-webkit-input-speech-button, that's all you need.
 example (http://stackoverflow.com/a/10982382) Link
 `
-input::-webkit-input-speech-button {
-  -webkit-appearance: none;width: 50px;height: 30px;background-color: #CCCCCC;
-}
+    input::-webkit-input-speech-button {
+      -webkit-appearance: none;width: 50px;height: 30px;background-color: #CCCCCC;
+    }
 `
 *always add -webkit-appearance: none;
 
@@ -27,23 +28,23 @@ input::-webkit-input-speech-button {
 HTML kodunda bir adet gizli input ekliyoruz. CSS ile inputu textareanın üzerine monte ediyoruz.
 
 `
-<textarea id="txt"></textarea>
-<input x-webkit-speech id="mike"/>
+    <textarea id="txt"></textarea>
+    <input x-webkit-speech id="mike"/>
 `
 
 Javascript kodu:
 `
-var mike = document.getElementById('mike');
-mike.onfocus = mike.blur;
-mike.onwebkitspeechchange = function(e) {
-    //console.log(e); // SpeechInputEvent
-    document.getElementById('txt').value = mike.value;  
-};
+    var mike = document.getElementById('mike');
+    mike.onfocus = mike.blur;
+    mike.onwebkitspeechchange = function(e) {
+        //console.log(e); // SpeechInputEvent
+        document.getElementById('txt').value = mike.value;  
+    };
 `
 
 Css kodu:
 `
-id mike {
+    id mike {
     font-size: 25px;
     width: 25px;
     height: 25px;
@@ -53,11 +54,11 @@ id mike {
     margin-left: 5px;
     outline: none;
     background: transparent;
-}
-id txt {
+    }
+    id txt {
     height: 150px;
     width: 150px;
-}
+    }
 `
 
 _Kaynak:_
