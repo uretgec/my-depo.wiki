@@ -64,3 +64,4 @@ _Kaynak:_
 * http://dvcs.w3.org/hg/speech-api/raw-file/tip/speechapi.html
 * http://code.google.com/p/wami-recorder/ (Söylediklerinizi kaydetmek isterseniz.)
 * http://slides.html5rocks.com/#flex-box-1
+* http://blog.robinrizvi.info/?p=14
