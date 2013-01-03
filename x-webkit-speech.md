@@ -41,7 +41,7 @@ mike.onwebkitspeechchange = function(e) {
 
 Css kodu:
 `
-#mike {
+id mike {
     font-size: 25px;
     width: 25px;
     height: 25px;
@@ -52,7 +52,7 @@ Css kodu:
     outline: none;
     background: transparent;
 }
-#txt {
+id txt {
     height: 150px;
     width: 150px;
 }
