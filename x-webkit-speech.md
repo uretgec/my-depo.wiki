@@ -10,7 +10,8 @@ Demo adresi: http://blogs.sitepointstatic.com/examples/tech/speech-input/index.h
 Uygun olmayan tarayıcılarda denetlemek için deneyebileceğiniz kod bloğu. Console.log ilede bu işlemi gerçekleştirebilirsiniz.
 `if (document.createElement("input").webkitSpeech === undefined) {
 	alert("Speech input is not supported in your browser.");
-}`
+}
+`
 
 #Stockoverflowda bulduğum bilgi: 
 You can add some style to input::-webkit-input-speech-button, that's all you need.
@@ -18,7 +19,8 @@ example (http://stackoverflow.com/a/10982382) Link
 `
 input::-webkit-input-speech-button {
   -webkit-appearance: none;width: 50px;height: 30px;background-color: #CCCCCC;
-}`
+}
+`
 *always add -webkit-appearance: none;
 
 ##Textarea Speech Rec Eklemek
