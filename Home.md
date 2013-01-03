@@ -1,2 +1,2 @@
-[TortoiseSVN](https://github.com/uretgec/my-depo/wiki/TortoiseSVN)
-[x webkit speech](https://github.com/uretgec/my-depo/wiki/x-webkit-speech)
+1. [TortoiseSVN](https://github.com/uretgec/my-depo/wiki/TortoiseSVN)
+2. [x webkit speech](https://github.com/uretgec/my-depo/wiki/x-webkit-speech)
