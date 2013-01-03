@@ -2,7 +2,7 @@
 
 Demo adresi: http://blogs.sitepointstatic.com/examples/tech/speech-input/index.html
 ##En basit yolu:
-`<input type="text" x-webkit-speech />`
+    `<input type="text" x-webkit-speech />`
 
 ##XHTML Standardına göre:
 `<input type="text" x-webkit-speech="x-webkit-speech" />`
