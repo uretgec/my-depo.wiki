@@ -21,20 +21,27 @@ input::-webkit-input-speech-button {
 }`
 *always add -webkit-appearance: none;
 
-## Textarea Speech Rec Eklemek
+##Textarea Speech Rec Eklemek
 HTML kodunda bir adet gizli input ekliyoruz. CSS ile inputu textareanın üzerine monte ediyoruz.
-`<textarea id="txt"></textarea>
-<input x-webkit-speech id="mike"/>`
 
+`
+<textarea id="txt"></textarea>
+<input x-webkit-speech id="mike"/>
+`
+
+Javascript kodu:
 `
 var mike = document.getElementById('mike');
 mike.onfocus = mike.blur;
 mike.onwebkitspeechchange = function(e) {
     //console.log(e); // SpeechInputEvent
     document.getElementById('txt').value = mike.value;  
-};`
+};
+`
 
-`#mike {
+Css kodu:
+`
+#mike {
     font-size: 25px;
     width: 25px;
     height: 25px;
@@ -48,7 +55,8 @@ mike.onwebkitspeechchange = function(e) {
 #txt {
     height: 150px;
     width: 150px;
-}`
+}
+`
 
 _Kaynak:_
 * http://www.phpied.com/x-webkit-speech-input-and-textareas/
