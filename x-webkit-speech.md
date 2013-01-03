@@ -65,3 +65,4 @@ _Kaynak:_
 * http://code.google.com/p/wami-recorder/ (Söylediklerinizi kaydetmek isterseniz.)
 * http://slides.html5rocks.com/#flex-box-1
 * http://blog.robinrizvi.info/?p=14
+* http://www.labnol.org/software/add-speech-recognition-to-website/19989/
