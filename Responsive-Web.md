@@ -8,6 +8,7 @@
 
 * [System Information API](http://www.w3.org/TR/system-info-api/) içindeki [Network Information API](http://www.w3.org/TR/netinfo-api/) ziyaretçinin bağlantı hızını bize 4 farklı parametre ile bildiriyor. very-slow, slow, fast ve very-fast. Bu sayede bağlantı hızına göre bizler daha düşük ya da yüksek çözünürlüklü resimler yükletebiliriz. 
 
+Örn:
      function show() {
         console.log(navigator.connection.bandwidth);
      }
