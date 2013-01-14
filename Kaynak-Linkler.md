@@ -1,0 +1,1 @@
+[Fixed Header - Sidebar - Footer CSS Codes](http://limpid.nl/lab/css/fixed/header-and-left-sidebar)
