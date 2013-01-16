@@ -1,5 +1,7 @@
 Google Chrome kullanıyorsanız komut satırında hangi özelliklerini kullanabildiğinizi bilmeniz yararlı olacaktır. Özellikle http cache kısmından sıkıntılı iseniz mutlaka bu komutlar işinize yarayacaktır.
 
+# chrome://chrome-urls/
+
 chrome://flags
 * Deneysel bilgi içeriyor. Burada yapacağınız değişiklikler Chrome2un bir daha hiç açılmamasına ya da performansta sorunlara yol açabilir.
 
@@ -38,6 +40,20 @@ chrome://sync-internals
 
 chrome://about
 * tüm ayarları listelemekte. 
+
+chrome://histograms
+* hiçbir fikrim yok.
+
+
+### Bu Bölümler Aktif Değil
+chrome://network
+chrome://stats
+
+# Diğer Komutlar
+view-cache:[URL]
+view-source:[URL]
+
+
 
 Kodları 2 farklı şekilde kullanabilirsiniz:
 
