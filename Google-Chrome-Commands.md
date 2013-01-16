@@ -40,6 +40,7 @@ chrome://about
 * tüm ayarları listelemekte. 
 
 Kodları 2 farklı şekilde kullanabilirsiniz:
+
         about:dns
         chrome://dns
 
