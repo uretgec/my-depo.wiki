@@ -14,3 +14,5 @@ Phonegap ile ilgili yaptığım araştırmalar ve basit bir Android uyg (HTML - 
 6. Install the Android SDK
 7. Intall PhoneGap Apache Cordova 2.2.0
 8. Avoid the pitfalls while creating Android Projects
+
+Eclipse kullanarak APK dosyasını oluşturma. [Buradan](http://www.srccodes.com/p/article/23/build-android-application-package-file-apk-using-eclipse-ide-and-android-development-tools-adt-plugin) [Buradan](http://www.vogella.com/articles/Android/article.html) [Buradan](http://stackoverflow.com/questions/4600891/how-to-build-apk-file)
