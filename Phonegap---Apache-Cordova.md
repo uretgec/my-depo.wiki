@@ -28,3 +28,4 @@ Decompile APk file
 7. http://stackoverflow.com/questions/6160554/how-to-encrypt-htmljs-assets-in-android-phonegap-mobile-app
 8. http://stackoverflow.com/questions/3593420/android-getting-source-code-from-an-apk-file/6081365#6081365
 9. http://code.google.com/p/easy-apk-dissassembler/
+10. https://play.google.com/store/apps/details?id=com.metago.astro&hl=tr
