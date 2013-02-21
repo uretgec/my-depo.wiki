@@ -18,6 +18,7 @@ Phonegap ile ilgili yaptığım araştırmalar ve basit bir Android uyg (HTML - 
 Eclipse kullanarak APK dosyasını oluşturma. [Buradan](http://www.srccodes.com/p/article/23/build-android-application-package-file-apk-using-eclipse-ide-and-android-development-tools-adt-plugin) [Buradan](http://www.vogella.com/articles/Android/article.html) [Buradan](http://stackoverflow.com/questions/4600891/how-to-build-apk-file)
 
 Decompile APk file
+
 1. https://www.youtube.com/watch?v=dQN39X9oTi8
 2. http://stackoverflow.com/questions/1249973/decompiling-dex-into-java-sourcecode
 3. http://code.google.com/p/dex2jar/
