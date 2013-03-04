@@ -58,3 +58,8 @@ Step 2 – Create a ISO Storage Repository
 Issue the following command within an SSH session:
 
 “xe sr-create name-label=LocalISO type=iso device-config:location=/var/opt/xen/ISO_Store device-config:legacy_mode=true content-type=iso“
+
+
+Bu alan muhtemelen size yetmeyecektir. 4GB çünkü. Local storage kısmını kullanmanız gerekir. 
+
+df -h ile mevcut strage lara bakın ve Localstrage olanını bulun. herkesin farklı bir klasör adı olabilir. Bendeki var/opt/xen/iso_import olarak gözüküyor. İçine ISO_Storage isimli bir klasör açıp 1Bdan byük iso dosyalarını buraya wget ile çekebilirim artık. SSH ile mkdir ile klasörü oluşturup cd ile klasörün içine girip wget -c ile sınırsız dosya indirme yapabilirim artık.
