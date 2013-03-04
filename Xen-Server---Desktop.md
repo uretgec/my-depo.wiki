@@ -63,3 +63,6 @@ Issue the following command within an SSH session:
 Bu alan muhtemelen size yetmeyecektir. 4GB çünkü. Local storage kısmını kullanmanız gerekir. 
 
 df -h ile mevcut strage lara bakın ve Localstrage olanını bulun. herkesin farklı bir klasör adı olabilir. Bendeki var/opt/xen/iso_import olarak gözüküyor. İçine ISO_Storage isimli bir klasör açıp 1Bdan byük iso dosyalarını buraya wget ile çekebilirim artık. SSH ile mkdir ile klasörü oluşturup cd ile klasörün içine girip wget -c ile sınırsız dosya indirme yapabilirim artık.
+
+Xencenterdada görünmesi için bunu storage olarak atamam lazım:
+      xe sr-create name-label=ISO_Storage type=iso device-config:location=/var/run/sr-mount/1b042bc0-16b3-fa45-f94d-7a6e4e3dafbe/ISO_Storage device-config:legacy_mode=true content-type=iso
