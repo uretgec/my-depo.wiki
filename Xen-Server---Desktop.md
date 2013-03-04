@@ -44,3 +44,17 @@ power-state ( RO): running
 
 
 Read more: http://eitwebguru.com/citrix-xen-vm-boot-error-code-invalid_source-unable-to-boot-from-cddvd/
+
+2 Yeni bir ISO klasörü oluşturmak istiyorsun?
+
+Step 1 – Creating the ISO Library Folder
+
+Connect to the XenServer using SSH and then issue the following command:
+
+“mkdir -p /var/opt/xen/ISO_Store“
+
+Step 2 – Create a ISO Storage Repository
+
+Issue the following command within an SSH session:
+
+“xe sr-create name-label=LocalISO type=iso device-config:location=/var/opt/xen/ISO_Store device-config:legacy_mode=true content-type=iso“
