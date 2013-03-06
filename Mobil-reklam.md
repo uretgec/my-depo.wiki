@@ -1,0 +1,2 @@
+1 Admob : Google'ın hazırladığı adsense tarzı reklam servisi: https://developers.google.com/mobile-ads-sdk/
+2 Amazon: Amazon'un Admob'a rakip hazırladığı reklam modeli: https://developer.amazon.com/sdk/mobileads.html
