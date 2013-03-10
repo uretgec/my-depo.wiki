@@ -12,12 +12,7 @@
 * Yahoo Connected TV - supports HTML - connectedtv.yahoo.com/developer
 * Opera TV - supports HTML - dev.opera.com/tv
 
-2. Philips ve benzer üretilerin bir platformu:
-* http://www.yourappontv.com/home
-
-3. Philips - G ve benzer üretilerin oluşturduğu ortam platform.
-* http://www.smarttv-alliance.org/Markets/Developers.aspx 
-
+2. Philips ve benzer üretilerin bir platformu: http://www.yourappontv.com/home
+3. Philips - G ve benzer üretilerin oluşturduğu ortam platform: http://www.smarttv-alliance.org/Markets/Developers.aspx 
 4. Lg: http://developer.lge.com/main/Intro.dev
 5. Samsung: http://www.samsungdforum.com/Devtools/SdkDownload
-6. 
