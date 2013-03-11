@@ -17,6 +17,9 @@ Phonegap ile ilgili yaptığım araştırmalar ve basit bir Android uyg (HTML - 
 
 Eclipse kullanarak APK dosyasını oluşturma. [Buradan](http://www.srccodes.com/p/article/23/build-android-application-package-file-apk-using-eclipse-ide-and-android-development-tools-adt-plugin) [Buradan](http://www.vogella.com/articles/Android/article.html) [Buradan](http://stackoverflow.com/questions/4600891/how-to-build-apk-file)
 
+Create first cordova app with windows console: C:\development\cordova-2.1.0\incubator-cordova-android\bin>create C:\Users\Ricar
+do\IDE\classic\eclipse\android_projects com.yourcompany.appname projectname
+
 Decompile APk file
 
 1. https://www.youtube.com/watch?v=dQN39X9oTi8
