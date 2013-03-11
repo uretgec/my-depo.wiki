@@ -23,4 +23,4 @@ WARNING: Under no circumstances use the primary IP of your server as the gateway
 
 /etc/resolv.conf
       
-nameserver 213.186.33.99
+      nameserver 213.186.33.99
