@@ -68,10 +68,19 @@ Xencenterdada görünmesi için bunu storage olarak atamam lazım:
 
       xe sr-create name-label=ISO_Storage type=iso device-config:location=/var/run/sr-mount/1b042bc0-16b3-fa45-f94d-7a6e4e3dafbe/ISO_Storage device-config:legacy_mode=true content-type=iso
 
+2 Kısaca yazıyorum:
+
+var/opt/xen/iso_import (mesela /var/run/sr-mount gibi ) bu yol her birinde farklı. var/opt/xen/iso_import 'un içine ISO_Storage isimli bir klasör açılması lazım. Artık wget ile isoları bu klasöre atmaya başlayabiliriz. 
+
+Bu isoları xendesktop ta görebilmek için kod:
+
+      xe sr-create name-label=ISO_Storage type=iso device-config:location=/var/run/sr-mount/ISO_Stoage device-config:legacy_mode=true content-type=iso
+
+Xen Desktopta hemen ISO_Storage isimli bir bölüm oluşacaktır. gerisi size ait.
+
 3 oluşturulan yeni vm ye xen-ttols kurulumu hızlı yolu.
 
       mkdir /mnt/xs-tools
       mount /dev/xvdd /mnt/xs-tools
       cd /mnt/xs-tools/Linux/
       bash install.sh
-
