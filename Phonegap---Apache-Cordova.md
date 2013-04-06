@@ -32,3 +32,7 @@ Decompile APk file
 8. http://stackoverflow.com/questions/3593420/android-getting-source-code-from-an-apk-file/6081365#6081365
 9. http://code.google.com/p/easy-apk-dissassembler/
 10. https://play.google.com/store/apps/details?id=com.metago.astro&hl=tr
+
+Eclipse'de APK Yüklemek ve Bunu telefonunuzda anlık olarak kullanmak: arama sonuçlarında çıkıyor direkt eclipse install apk file diye arat...
+
+http://docs.monaca.mobi/en/ adresinde phonegap ve eklentileri hakkında örnekler var. Monaca da phonegap benzeri bir oluşum aslında. En azından daha düzgün bir dökümantasyona sahip.
