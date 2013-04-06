@@ -36,3 +36,5 @@ Decompile APk file
 Eclipse'de APK Yüklemek ve Bunu telefonunuzda anlık olarak kullanmak: arama sonuçlarında çıkıyor direkt eclipse install apk file diye arat...
 
 http://docs.monaca.mobi/en/ adresinde phonegap ve eklentileri hakkında örnekler var. Monaca da phonegap benzeri bir oluşum aslında. En azından daha düzgün bir dökümantasyona sahip.
+
+Android ile ilgili bir şeyler bilmek istiyorsak kesinlikle ikinci ziyart edilecek yer burası.: http://www.vogella.com Unutma bir ara burayı komple bilgisayarına kaydetmeyi unutma.
