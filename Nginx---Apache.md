@@ -3,3 +3,4 @@ https://www.digitalocean.com/community/articles/how-to-set-up-nginx-virtual-host
 https://www.digitalocean.com/community/articles/how-to-install-wordpress-nginx-php-and-varnish-on-ubuntu-12-04
 https://www.digitalocean.com/community/articles/how-to-set-up-nginx-load-balancing
 https://www.digitalocean.com/community/articles/how-to-configure-nginx-as-a-front-end-proxy-for-apache
+http://kbeezie.com/nginx-configuration-examples/
