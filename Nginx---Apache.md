@@ -4,3 +4,4 @@ https://www.digitalocean.com/community/articles/how-to-install-wordpress-nginx-p
 https://www.digitalocean.com/community/articles/how-to-set-up-nginx-load-balancing
 https://www.digitalocean.com/community/articles/how-to-configure-nginx-as-a-front-end-proxy-for-apache
 http://kbeezie.com/nginx-configuration-examples/
+http://mediacorecommunity.org/docs/install/nginx-uwsgi.html
