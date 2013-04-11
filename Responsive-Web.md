@@ -29,3 +29,7 @@ veya
      </script>
 
 Farklı işletim sistemlerinde bu değerler farklı birimlerle çıkmakta ve döküman henüz taslak aşamasında.
+
+Güzel bir döküman Mobil web için HTML doxtype:
+
+* http://en.wikipedia.org/wiki/XHTML_Mobile_Profile
