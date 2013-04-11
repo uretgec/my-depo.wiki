@@ -33,3 +33,7 @@ Farklı işletim sistemlerinde bu değerler farklı birimlerle çıkmakta ve dö
 Güzel bir döküman Mobil web için HTML doxtype:
 
 * http://en.wikipedia.org/wiki/XHTML_Mobile_Profile
+
+Responsive Nav ile ilgili güzel bir örnek:
+
+* http://coding.smashingmagazine.com/2013/04/09/javascript-plugin-for-responsive-navigation/
