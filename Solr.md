@@ -8,7 +8,7 @@
 7. cp dist/solr-4.2.1.war /opt/solr/solr.war
 8. chown tomcat:tomcat -R /opt/solr
 
-`
+`     
       cat > /usr/share/tomcat6/conf/Catalina/localhost/solr.xml 
       <?xml version="1.0" encoding="utf-8"?>
       <Context docBase="/opt/solr/solr.war" debug="0" crossContext="true">
