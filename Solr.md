@@ -22,3 +22,6 @@ Yolu ve XML Dosyası:
 
 - service tomcat6 start
 - service tomcat6 status
+
+Kaynak:
+http://lucene.apache.org/solr/4_2_1/tutorial.html
