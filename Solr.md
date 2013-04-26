@@ -1,0 +1,8 @@
+1. http://openjdk.java.net/install/ yum install java-1.7.0-openjdk
+2. http://newpush.com/2011/10/how-to-install-tomcat-6-on-rhel-6-or-centos-6/ yum -y install tomcat6 tomcat6-webapps tomcat6-admin-webapps
+3. wget http://ftp.itu.edu.tr/Mirror/Apache/lucene/solr/4.2.1/solr-4.2.1.tgz
+4. cd solr-4.2.1
+5. cp -a example/solr /opt/
+6. cp dist/solr-4.2.1.war /opt/solr/solr.war
+7. chown tomcat:tomcat -R /opt/solr
+8. 
