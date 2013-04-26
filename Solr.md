@@ -24,4 +24,6 @@ Yolu ve XML Dosyası:
 - service tomcat6 status
 
 Kaynak:
-http://lucene.apache.org/solr/4_2_1/tutorial.html
+* http://lucene.apache.org/solr/4_2_1/tutorial.html
+* http://www.solrtutorial.com/solr-in-5-minutes.html
+* http://www.mkyong.com/tomcat/tomcat-default-administrator-password/
