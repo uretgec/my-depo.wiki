@@ -7,4 +7,6 @@
 6. cp -a example/solr /opt/
 7. cp dist/solr-4.2.1.war /opt/solr/solr.war
 8. chown tomcat:tomcat -R /opt/solr
-9. 
+
+
+- service tomcat6 start
