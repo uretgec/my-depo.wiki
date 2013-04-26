@@ -8,5 +8,7 @@
 7. cp dist/solr-4.2.1.war /opt/solr/solr.war
 8. chown tomcat:tomcat -R /opt/solr
 
+- chkconfig tomcat6 on && service tomcat6 restart
 
 - service tomcat6 start
+- service tomcat6 status
