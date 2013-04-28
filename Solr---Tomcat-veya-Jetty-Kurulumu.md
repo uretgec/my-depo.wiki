@@ -36,6 +36,42 @@ Go to C:\apache-solr-4.0.0\dist and copy apache-solr-dataimporthandler-extras-4.
 Create a file with name data-conf.xml  in C:\solr-home\collection1\conf and add your database details to it like
 
 
+<dataConfig>
+
+<dataSource type="JdbcDataSource" driver="com.mysql.jdbc.Driver" url="jdbc:mysql://localhost:3306/javaguysDB" user="root" password="root" batchSize="1" />
+<document name="emp">
+<entity name="emp_details" query="SELECT * FROM emp_details">
+<field column="id" name="id" />
+<field column="name" name="name" />
+<field column="address" name="address" />
+<field column="details" name="details" />
+</entity>
+</document>
+</dataConfig>
+
+Add this file entry to C:\solr-home\collection1\conf\solr-config.xml file like</requestHandler>
+
+<requestHandler name="/dataimport" class="org.apache.solr.handler.dataimport.DataImportHandler">
+<lst name="defaults">
+<str name="config">data-config.xml</str>
+</lst>
+</requestHandler>
+
+Copy apache-solr-4.0.war from C:\apache-solr-4.0.0\dist directory to webapps directory inside Tomcat.
+Start your Tomcat and check webapps directory having one new directory added with name solr.
+Look inside C:\apache-tomcat-6.0.36\webapps\solr\WEB-INF and open web.xml in a text editor, now look for an entry like this
+
+<!-- <env-entry>
+<env-entry-name>solr/home</env-entry-name>
+<env-entry-value> /Path/To/My/solr/Home/solr/</env-entry-value>
+<env-entry-type>java.lang.String</env-entry-type>
+</env-entry> -->
+
+
+uncomment the entry and add your solr-home path C:\solr-home to /home/javaguys/solr-home/collection1/confsolr-config.xml file under <config> tag.
+Add your new libraries location to C:\solr-home\collection1\conf\solr-config.xml.  just under <config>  tag like <lib dir="C:\solr-home\lib" />.
+And you are all done with it , start your server to localhost:8080/solr and you will get your solr admin panel up.
+
 Kaynak:
 * http://lucene.apache.org/solr/4_2_1/tutorial.html
 * http://www.solrtutorial.com/solr-in-5-minutes.html
