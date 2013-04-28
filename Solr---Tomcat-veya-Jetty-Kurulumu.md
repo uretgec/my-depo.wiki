@@ -88,6 +88,8 @@ Kaynaklar:
 * solrconfig.xml de <lib dir="../lib" /> olarak vermek sorunsuz işlem yapmamızı sağlıyor. indirdiğiniz solr klasöründeki /lib ve /dist klasörlerini /opt/solr içine kopyalamanız gerekli. Aynı zamanda dataimport jar dosyalarını ve solr-cell dosyalarınıda aynı şekilde /lib klasörüne kopyalamalısınız. 
 * Dataimport class ismi ve dosyası içinde alağdaki kodu solrconfig.xml içine ekleyin.
 
+eklenecek bölüm:
+
       <requestHandler name="/dataimport" class="solr.DataImportHandler">
       <lst name="defaults">
       <str name="config">data-config.xml</str>
