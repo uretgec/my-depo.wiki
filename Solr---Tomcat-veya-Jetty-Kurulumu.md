@@ -98,3 +98,20 @@ eklenecek bölüm:
 
 * data-config.xml isminde bir dosya oluşturun. data import için gerekli bilgileri içine yazacaksınız. 
 * webden yapılacak import işlemlerinde debug seçeneği seçilmez ise full-import işlemi yapılıyor. Eğer debug seçerseniz sadece rows sayısı kadar indexleme yapılıyor. 
+* Birden çok kaynaktan aynı source u çekmek için data-config.xml deki içeriği çoklamak gerekiyor. 
+
+Örnek xml: 
+      <?xml version="1.0" encoding="UTF-8"?>
+            <dataConfig>
+            <dataSource name="db1" ... />
+            <dataSource name="db2"... />
+      <document>
+            <entity name="outer" dataSource="db1" query=" ... ">
+            <field column="id" />
+            <entity name="inner" dataSource="db2" query=" select from ... where id = ${outer.id} ">
+            <field column="innercolumn" splitBy=":::" />
+            </entity>
+            </entity>
+      </document>
+
+* facet için config dosyasından değişiklik yapılması gerekiyor. İçerikleri filtrelemek için kullanılıyor. İçerikleri kategorilere ayırmak için kullanılıyor.
