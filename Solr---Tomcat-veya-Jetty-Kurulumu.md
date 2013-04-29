@@ -101,6 +101,7 @@ eklenecek bölüm:
 * Birden çok kaynaktan aynı source u çekmek için data-config.xml deki içeriği çoklamak gerekiyor. 
 
 Örnek xml: 
+
       <?xml version="1.0" encoding="UTF-8"?>
             <dataConfig>
             <dataSource name="db1" ... />
