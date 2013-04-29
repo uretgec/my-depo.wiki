@@ -116,3 +116,11 @@ eklenecek bölüm:
       </document>
 
 * facet için config dosyasından değişiklik yapılması gerekiyor. İçerikleri filtrelemek için kullanılıyor. İçerikleri kategorilere ayırmak için kullanılıyor.
+* Data-importta eski verilerin silinmesini istiyorsak ve solr (henüz bilmiyorum bunu otomatikte yapabilir.) bunu yapsın dersek:
+
+İki adet komut işimizi görüyor:
+
+      http://localhost:8983/solr/update?stream.body=<delete><query>*:*</query></delete>
+      http://localhost:8983/solr/update?stream.body=<commit/>
+
+* cronjob ile dataimport zamanlarını ayarlayabilir ve bu işlemleri yapmasını sağlayabilirsin.
