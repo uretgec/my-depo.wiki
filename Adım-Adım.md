@@ -7,6 +7,7 @@ http://www.markomedia.com.au/wordpress-nginx-configuration/
 http://www.markomedia.com.au/nginx-htpasswd-howto-generate-one/
 4. Mysql - PhpFpm - Php ve eklentilerinin kurulumu
 5. Phalcon extension kurulumu
+5. APC kurulumu
 6. PhpMyAdmin Kurulumu
 7. Htop - Iftop kurulumları
 8. Dropbox Kurulumu
@@ -22,3 +23,4 @@ Phpmyadmin klasör adı ve k.adı - şifresi
 Ftp k.adı ve şifresi
 Php.ini ayarları
 Sitelerin klasör isimleri isimlendirme şekilleri
+Apc.php ismi - k.adı ve şifresi
