@@ -1,9 +1,40 @@
+yum update 
+
+### SSH Password Change:
+* passwd
+* reload sshd
+
+### Cron: (not installed)
+* yum install vixie-cron crontabs
+* /sbin/chkconfig crond on
+* /sbin/service crond start
+
+<pre><code>
+* * * * * - Every Minute
+12 * * * * - 12th minute on the hour
+0,15,30,45 * * * * - every 15 minutes
+0 4 * * * - every day at 4:00am
+0 4 * * 2 - every Tuesday at 4:00am
+*/4 2-6 * * * - between the hours of 2:00am and 6:00am
+</code></pre>
+
+* crontab -e - Edit your crontab
+* crontab -l - List
+* crontab -r - Erase
+* you can edit another user’s by specifying crontab -u <user> -e
+
+* @hourly - Shorthand for 0 * * * *
+* @daily - Shorthand for 0 0 * * *
+* @weekly - Shorthand for 0 0 * * 0
+* @monthly - Shorthand for 0 0 1 * *
+* @yearly - Shorthand for 0 0 1 1 *
+
 ### SSH Port Change:
 
 * yum install nano
 * cp /etc/ssh/sshd_config /etc/ssh/sshd_config_backup
 * vi /etc/ssh/sshd_config
-* #Port 22 => Port (Newportnumber)
+* #Port 22 => Port (Newportnumber) => between 1025 and 65536
 
 * killall -HUP sshd 
 * netstat -nltp | grep sshd
