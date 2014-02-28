@@ -123,6 +123,10 @@ tar
 tar -zxvf phpMyAdmin-4.1.8-all-languages.tar.gz
 mv phpMyAdmin-4.1.8-all-languages /home/phpmyadmin
 
+php.ini file:
+session.save_path = "/var/lib/php/session"
+and create "session" CHMOD 777 folder.
+
 ### Services Start
 chkconfig nginx mysqld php-fpm on
 
