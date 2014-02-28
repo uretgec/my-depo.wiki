@@ -86,3 +86,23 @@ rpm -Uvh remi-release-6*.rpm epel-release-6*.rpm
 nano /etc/yum.repos.d/remi.repo
 
 * All enable=0 => enable=1
+
+### Php And Extension:
+yum --enablerepo=remi,remi-php55 install php-fpm php-common gcc php-pecl-apc php-cli php-pear php-pdo php-gd php-mbstring php-mcrypt php-xml
+
+<pre><code>
+APC (php-pecl-apc) – APC caches and optimizes PHP intermediate code
+CLI (php-cli) – Command-line interface for PHP
+PEAR (php-pear) – PHP Extension and Application Repository framework
+PDO (php-pdo) – A database access abstraction module for PHP applications
+MySQL (php-mysqlnd) – A module for PHP applications that use MySQL databases
+PostgreSQL (php-pgsql) – A PostgreSQL database module for PHP
+MongoDB (php-pecl-mongo) – PHP MongoDB database driver
+SQLite (php-sqlite) – Extension for the SQLite V2 Embeddable SQL Database Engine
+Memcache (php-pecl-memcache) – Extension to work with the Memcached caching daemon
+Memcached (php-pecl-memcached) – Extension to work with the Memcached caching daemon
+GD (php-gd) – A module for PHP applications for using the gd graphics library
+XML (php-xml) – A module for PHP applications which use XML
+MBString (php-mbstring) – A module for PHP applications which need multi-byte string handling
+MCrypt (php-mcrypt) – Standard PHP module provides mcrypt library support
+</code></pre>
