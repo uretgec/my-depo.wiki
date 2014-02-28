@@ -118,3 +118,6 @@ Remove test database and access to it? [Y/n] y
 Reload privilege tables now? [Y/n] y
 
 yum --enablerepo=epel install phpMyAdmin
+
+### Services Start
+chkconfig nginx mysqld php-fpm on
