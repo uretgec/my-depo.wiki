@@ -88,7 +88,7 @@ nano /etc/yum.repos.d/remi.repo
 * All enable=0 => enable=1
 
 ### Php And Extension:
-yum --enablerepo=remi,remi-php55 install php-fpm php-common gcc php-pecl-apc php-cli php-pear php-pdo php-gd php-mbstring php-mcrypt php-xml php-mysqlnd mysql-server
+yum --enablerepo=remi,remi-php55 install php-fpm php-common php-devel gcc php-pecl-apc php-cli php-pear php-pdo php-gd php-mbstring php-mcrypt php-xml php-mysqlnd mysql-server 
 
 <pre><code>
 APC (php-pecl-apc) – APC caches and optimizes PHP intermediate code
@@ -121,3 +121,9 @@ yum --enablerepo=epel install phpMyAdmin
 
 ### Services Start
 chkconfig nginx mysqld php-fpm on
+
+### Phalcon
+yum install git
+git clone --depth=1 git://github.com/phalcon/cphalcon.git
+cd cphalcon/build
+sudo ./install
