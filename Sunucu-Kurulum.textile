@@ -54,3 +54,29 @@ enabled=1
 </code></pre>
 
 yum intall nginx
+chkconfig nginx on
+
+<pre><code>
+# service nginx start
+# service nginx stop
+# service nginx restart
+# service nginx status
+# service nginx reload
+</code></pre>
+
+<pre><code>
+Default configuration directory: /etc/nginx/
+Default SSL and vhost config directory: /etc/nginx/conf.d/
+Default log file directory: /var/log/nginx/
+Default document root directory: /usr/share/nginx/html
+Default configuration file: /etc/nginx/nginx.conf
+Default server access log file: /var/log/nginx/access.log
+Default server access log file: /var/log/nginx/error.log
+</code></pre>
+
+### Extras:
+yum install wget
+wget http://pkgs.repoforge.org/rpmforge-release/rpmforge-release-0.5.3-1.el6.rf.x86_64.rpm
+rpm -ihv rpmforge-release-0.5.3-1.el6.rf.x86_64.rpm
+yum install htop
+
