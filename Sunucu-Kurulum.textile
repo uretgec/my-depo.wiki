@@ -41,3 +41,16 @@ yum update
 * (Firewall is active) ufw allow (Newportnumber)/tcp
 
 ***
+
+### Nginx:
+nano /etc/yum.repos.d/nginx.repo
+
+<pre><code>
+[nginx]
+name=nginx repo
+baseurl=http://nginx.org/packages/centos/$releasever/$basearch/
+gpgcheck=0
+enabled=1
+</code></pre>
+
+yum intall nginx
