@@ -17,25 +17,25 @@ www.myserver.com points to WebDroplet (1.2.3.4)
 Except "api.myserver.com" points to ApiDroplet (5.6.7.8) & "*.api.myserver.com points to ApiDroplet (5.6.7.8)" (i.e. any sub-sub domain under api.myserver.com).
 
 The following information will be shown (your IP addresses, Domain name and Droplets will be different):
-![](https://raw.github.com/uretgec/my-depo/blob/master/dns/img1.png)
+![](https://raw.github.com/uretgec/my-depo/master/dns/img1.png)
 
 Click on VIEW (The magnifying glass next to the "myserver.com" domain name) to view the domain records:
-![](https://raw.github.com/uretgec/my-depo/blob/master/dns/img2.png)
+![](https://raw.github.com/uretgec/my-depo/master/dns/img2.png)
 
 Click on Add Record, select A record, enter "api" (or your desired sub-domain name) and the IP address of your droplet (5.6.7.8 in the example below):
-![](https://raw.github.com/uretgec/my-depo/blob/master/dns/img3.png)
+![](https://raw.github.com/uretgec/my-depo/master/dns/img3.png)
 
 NOTE: There is no dot after the name api
 Click CREATE to add the new DNS record. Your records will look like so:
 ![](https://raw.github.com/uretgec/my-depo/blob/master/dns/img4.png)
 
 Click Add Record again, select CNAME, enter "*.api" (or your desired sub-domain name) and the fully-qualified name of your droplet (api.myserver.com. in the example below):
-![](https://raw.github.com/uretgec/my-depo/blob/master/dns/img5.png)
+![](https://raw.github.com/uretgec/my-depo/master/dns/img5.png)
 
 NOTE: The is no dot after the "*.api`" -- there is a dot after the fully-qualified domain name (api.myserver.com.)
 
 Click CREATE to add the new DNS record.
-![](https://raw.github.com/uretgec/my-depo/blob/master/dns/img6.png)
+![](https://raw.github.com/uretgec/my-depo/master/dns/img6.png)
 
 `$TTL    1800
 @       IN  SOA NS1.DIGITALOCEAN.COM.   hostmaster.myserver.com. (
