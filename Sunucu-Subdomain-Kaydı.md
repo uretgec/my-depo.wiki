@@ -20,7 +20,7 @@ The following information will be shown (your IP addresses, Domain name and Drop
 ![](https://raw.github.com/uretgec/my-depo/blob/master/dns/img1.png)
 
 Click on VIEW (The magnifying glass next to the "myserver.com" domain name) to view the domain records:
-![](https://raw.github.com/uretgec/my-depo/master/dns/img2.png)
+![](https://raw.github.com/uretgec/my-depo/blob/master/dns/img2.png)
 
 Click on Add Record, select A record, enter "api" (or your desired sub-domain name) and the IP address of your droplet (5.6.7.8 in the example below):
 ![](https://raw.github.com/uretgec/my-depo/blob/master/dns/img3.png)
