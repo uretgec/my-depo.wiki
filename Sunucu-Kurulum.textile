@@ -139,6 +139,14 @@ git clone --depth=1 git://github.com/phalcon/cphalcon.git
 cd cphalcon/build
 sudo ./install
 
+* If build folder install throw error, try this
+cd ext
+phpize
+./configure
+make
+sudo make install
+
+
 nano /etc/php.ini
 extension=phalcon.so
 gi.fix_pathinfo=0
