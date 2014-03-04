@@ -149,7 +149,7 @@ sudo make install
 
 nano /etc/php.ini
 extension=phalcon.so
-gi.fix_pathinfo=0
+cgi.fix_pathinfo=0
 
 nano /etc/php-fpm.d/www.conf
 listen = 127.0.0.1:9000 => /var/run/php-fpm.sock
