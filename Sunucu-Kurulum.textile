@@ -89,7 +89,9 @@ nano /etc/yum.repos.d/remi.repo
 
 yum update
 ### Php And Extension:
-yum --enablerepo=remi,remi-php55 install php-fpm php-common php-devel gcc php-pecl-apc php-cli php-pear php-pdo php-gd php-mbstring php-mcrypt php-xml php-mysqlnd mysql-server 
+yum --enablerepo=remi,remi-php55 install php-fpm php-common php-devel gcc php-pecl-apc php-cli php-pear php-pdo php-gd php-mbstring php-mcrypt php-xml 
+
+yum install php-mysqlnd mysql-server 
 
 <pre><code>
 APC (php-pecl-apc) – APC caches and optimizes PHP intermediate code
