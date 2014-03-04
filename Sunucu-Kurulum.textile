@@ -87,6 +87,7 @@ nano /etc/yum.repos.d/remi.repo
 
 * All enable=0 => enable=1
 
+yum update
 ### Php And Extension:
 yum --enablerepo=remi,remi-php55 install php-fpm php-common php-devel gcc php-pecl-apc php-cli php-pear php-pdo php-gd php-mbstring php-mcrypt php-xml php-mysqlnd mysql-server 
 
