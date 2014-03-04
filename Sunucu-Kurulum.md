@@ -154,4 +154,4 @@ gi.fix_pathinfo=0
 nano /etc/php-fpm.d/www.conf
 listen = 127.0.0.1:9000 => /var/run/php-fpm.sock
 
-service restart php-fpm
+service php-fpm restart
