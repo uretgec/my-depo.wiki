@@ -27,7 +27,7 @@ Click on Add Record, select A record, enter "api" (or your desired sub-domain na
 
 NOTE: There is no dot after the name api
 Click CREATE to add the new DNS record. Your records will look like so:
-![](https://raw.github.com/uretgec/my-depo/blob/master/dns/img4.png)
+![](https://raw.github.com/uretgec/my-depo/master/dns/img4.png)
 
 Click Add Record again, select CNAME, enter "*.api" (or your desired sub-domain name) and the fully-qualified name of your droplet (api.myserver.com. in the example below):
 ![](https://raw.github.com/uretgec/my-depo/master/dns/img5.png)
