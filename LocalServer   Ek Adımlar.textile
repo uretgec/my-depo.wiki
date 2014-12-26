@@ -20,3 +20,6 @@ netstat -a | more
 netstat -ap | grep ssh
 
 clear : ekranı temizler.
+ntop : network trafik 
+w : şu an kimler sisteme bağlı
+uptime : bilgisi
