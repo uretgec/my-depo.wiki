@@ -23,7 +23,8 @@ firewall-cmd --reload
 ss -tnlp|grep ssh
 Çıktısı: LISTEN     0      128                       *:2292                     *:*      users:(("sshd",2786,3)) (Tekl satır olması lazım. Çünkü sshdconfig dosyasında tek bir ip tanımladık. Eğer tanımlamasaydı 2 adet *.** ve ::.** şeklinde 2 adet listen listesi çıkacaktı. )
 
-
+Dışarıdan bağlanmak için komut: 
+ssh -p **** root@IPADDRESS
 
 
 Bundan sonra sırasıyla root kullanıcı adını değiştirmek - ssh port değişikliği - ssh key tanımlama - v.b. ayarlarının yapılmasını bitirdikten sonra OpenVZ kurulum denemelerine başlayacağım.
