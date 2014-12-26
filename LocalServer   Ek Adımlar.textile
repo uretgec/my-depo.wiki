@@ -5,3 +5,8 @@ wget http://download.opensuse.org/repositories/shells:fish:release:2/CentOS_7/sh
 cd ..
 yum install fish
 
+Shell Command olarak fish default gelmiyor. Komut ile aktif edilmesi lazım.
+
+chsh -s /usr/bin/fish (fish nereye kuruldu ise onun klasörüne git)
+chsh -s /bin/bash (eskiye dönüş)
+
