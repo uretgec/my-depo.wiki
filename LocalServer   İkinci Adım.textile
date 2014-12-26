@@ -12,6 +12,7 @@ cp -p /etc/ssh/sshd_config /etc/ssh/sshd_config.orig
 nano /etc/ssh/sshd_config
 Port ****
 ListenAddress LocalIpAddress:**** (Sadece bu local ipden girşe ve bu porta izin vermek istiyorum)
+Protokol 2
 
 semanage port -a -t ssh_port_t -p tcp 2292
 semanage port -l | grep ssh
@@ -26,5 +27,30 @@ ss -tnlp|grep ssh
 Dışarıdan bağlanmak için komut: 
 ssh -p **** root@IPADDRESS
 
+3 SSH Username Değiştirme : Daha sonra
+
+
+4 Parolası Giriş - SSH Key Tanımlama:
+ ssh-keygen -t rsa
+Generating public/private rsa key pair.
+Enter file in which to save the key (/home/cent/.ssh/id_rsa):   # Enter
+Created directory '/home/cent/.ssh'.
+Enter passphrase (empty for no passphrase):   # set passphrase (set no passphrase to Enter with empty)
+Enter same passphrase again:
+Your identification has been saved in /home/cent/.ssh/id_rsa.
+Your public key has been saved in /home/cent/.ssh/id_rsa.pub.
+The key fingerprint is:
+38:f1:b4:6d:d3:0e:59:c8:fa:1d:1d:48:86:f0:fe:74 cent@dlp.server.world
+The key's randomart image is:
+
+mv ~/.ssh/id_rsa.pub ~/.ssh/authorized_keys
+chmod 600 ~/.ssh/authorized_keys 
+
+Winscp ile root dizininde .ssh/id_rsa dosyasını bilgisayara indiriyoruz.
+PuttyGen programını açıp İmport -> Key diyip id_rsa dosyasını seçiyoruz. Sağ alttaki save private key butonuna tıklayıp id_rsa.ppk dosyası olarak kaydediyoruz.
+
+Artık Putty içinden SSH -> Tunnel kısmına id_rsa.ppk yolunu veriyoruz. mRemoteNg yada direkt Putty ile şifresiz giriş yapabiliriz.
+
+NOT: Localhost içinde kullanıcılarında ssh key ile girebilmlerini sağlaman gerekiyor. En güzel dökümantasyon bu adreste. http://www.server-world.info/en/note?os=CentOS_7&p=ssh&f=4
 
 Bundan sonra sırasıyla root kullanıcı adını değiştirmek - ssh port değişikliği - ssh key tanımlama - v.b. ayarlarının yapılmasını bitirdikten sonra OpenVZ kurulum denemelerine başlayacağım.
