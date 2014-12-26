@@ -10,3 +10,13 @@ Shell Command olarak fish default gelmiyor. Komut ile aktif edilmesi lazım.
 chsh -s /usr/bin/fish (fish nereye kuruldu ise onun klasörüne git)
 chsh -s /bin/bash (eskiye dönüş)
 
+KOmutlar:
+free : ram miktarını hızlı bir şekilde gösterir.
+option m displays the values in MB
+option t displays the “Total” line, which is sum of physical and swap memory values
+option o is to hide the buffers/cache line from the above example.
+
+netstat -a | more
+netstat -ap | grep ssh
+
+clear : ekranı temizler.
