@@ -1,0 +1,17 @@
+Centos 7 kurulumu ile OpenVZ ile ilgili olan hayallerim suya düştü. Uyumlu olmadığı için bir türlü kurulumunu yapamadım. Muhtemelen Kernel sürümü düşürülerek kurulumu yapıyor yazsada ben o kadar bilgi sahibi olmadığım denemek istemedim.
+
+* Araştırdım şu gerçeklere ulaştım. 
+- Her ne kadar istediğim şey sanallaştırma işlemi olsada ve bunu sağlayan en güzel aracım OpenVZ olarak elimde duruyor olsada çalıştıramayınca böyle oluyor. 
+- Bu adımdan sonra madem sanallaştıramıyorum konteynerlara ayırayım diye düşündüm. Bunun için LXContainer (Ubuntu içinde hazır geliyormuş. Centos 7 de kurulumu bayağı bir işlem gerektiriyor.) Daha sonra her zaman adını duyduğum ama hiç kullanamadığım Docker çıktı karşıma. Eskiden LXContainer kullanan Docker şimdilerde LXContainer üzerine geliştirdiği bölümleme mekanizmasını kullanıyor. Centos 7 ilede çok güzel çalıştığı söyleniyor. Her ne kadar Ubuntu ile içli dışlı olsada. 
+
+- Şu an serverımı sıfırdan yeniden kurdum. Centos 7 ve adım adım docker kurulumuda dahil toplam 15dk sürdü. (İlk kurulum yaklaşık 2 saatimi almıştı.)
+
+- Docker'dan anladığım kadar bahsetmem gerekirse. Hangi geliştirme ortamına ihtiyacım var ise o ortamı kurmak için önceden hazırladığım yada varolan hazırdaki Docker File dosyasını çalıştırarak saniyeler içerisinde kendime istediğim geliştirme ortamını kurabiliyorum. Dİyelim sadece nginx sunucuna ihtiyacım var. Direkt Ubuntu yada Centos7 içine nginx kurulmuş Docker file dosyamı çalıştırıyorum işlem tamamdır. Bunların her birine container diyorlar. Her bir container birbirinden bağımsız ve birbirlerinden haberleri yok. Eğer isterseniz containerlerarı birbirleri ile haberleştirebilir yada sonsuza kadar sağır bırakabilirsiniz. İşleminiz bitince ilgili container silebilir yada sürekli açlışır halede kalmalarını sağlayabilirsiniz. 
+
+- Henüz ilk adımı atmış biri olarak kendime şimdilik 3 adet container oluşturacağım. 
+
+1 Gitlab Container -> Kendime ait bir git sunucusu aynı zamanda arayüz il destekleniyor. 
+2 Main Container -> Docker Container larını tek bir web arayüzü altından yönetebilmek için gerekli. Aklımda tutumak gibi huyum yok. Github üzerinde arayüzlerden bir tanesini seçeceğim.
+3 Development Container -> Projelerimi tek tek bu development sunucusu üzerinden kontrol edeceğim. 
+
+
