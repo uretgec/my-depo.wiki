@@ -15,3 +15,5 @@ Centos 7 kurulumu ile OpenVZ ile ilgili olan hayallerim suya düştü. Uyumlu ol
 3 Development Container -> Projelerimi tek tek bu development sunucusu üzerinden kontrol edeceğim. 
 
 
+yum install docker
+systemctl start docker.service
