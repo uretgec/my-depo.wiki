@@ -8,6 +8,9 @@ yum install htop
 
 2 SSH portunu değiştirmek. Centos 7 de biraz değişmiş. sshd_config dosyasından direkt değiştirebilirken şimdi firewalld ile ilgili porta izin vermek gerekiyor.
 
+
+sudo yum -y install policycoreutils-python
+
 cp -p /etc/ssh/sshd_config /etc/ssh/sshd_config.orig
 nano /etc/ssh/sshd_config
 Port ****
