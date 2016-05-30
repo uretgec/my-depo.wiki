@@ -69,3 +69,10 @@ sudo chmod 770 /var/lib/redis
 
 
 systemctl start redis
+systemctl enable redis
+
+3 MariaDB Kurulumu
+sudo apt-get install mariadb-server
+mysql_secure_installation
+
+Tüm sorulara Y cevabı veriliyor. Yeni bir şifre giriliyor root kullanıcısı için.
