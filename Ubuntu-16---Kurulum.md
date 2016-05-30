@@ -17,8 +17,6 @@ cd redis-stable
 make
 make test
 sudo make install
-cd utils
-sudo ./install_server.sh
 
 2.1. Redis Konfigrasyonu
 
@@ -41,7 +39,7 @@ Dosya içindeki değişiklikler:
 supervised systemd (Devamlı çalışması için)
 dir /var/lib/redis
 requirepass foobared (güvenli şifre -  echo "digital-ocean" | sha256sum )
-
+daemonize yes
 
 Systemd ye eklemek için:
 sudo nano /etc/systemd/system/redis.service dosyasını oluştur ve içine:
@@ -51,17 +49,20 @@ Description=Redis In-Memory Data Store
 After=network.target
 
 [Service]
+Type=forking
 User=redis
 Group=redis
-ExecStart=/usr/local/bin/redis-server /etc/redis/6379.conf
+ExecStart=/usr/local/bin/redis-server /etc/redis/redis.conf
 ExecStop=/usr/local/bin/redis-cli shutdown
 Restart=always
+RemainAfterExit=yes
 
 [Install]
 WantedBy=multi-user.target
 
 Redis Kullanıcı + Grup Oluşturma ve Yetkilendirme:
 sudo adduser --system --group --no-create-home redis
+sudo mkdir /var/lib/redis
 sudo chown redis:redis /var/lib/redis
 sudo chown redis:redis /var/log/redis_6379.log
 sudo chmod 770 /var/lib/redis
